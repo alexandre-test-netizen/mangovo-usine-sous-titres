@@ -275,7 +275,7 @@ class MangOvoSubtitleFactoryApp(_AppBase):
         self._bg_canvas = tk.Canvas(self, highlightthickness=0, bd=0, bg="#12151c")
         self._bg_canvas.place(x=0, y=0, relwidth=1, relheight=1)
         self._bg_canvas.bind("<Configure>", self._on_bg_resize)
-        self._bg_canvas.lower()
+        tk.Misc.lower(self._bg_canvas)
 
         # Panneau central compact laissant apparaître l'image de fond tout autour
         self._default_card_border = "#3d465b"
